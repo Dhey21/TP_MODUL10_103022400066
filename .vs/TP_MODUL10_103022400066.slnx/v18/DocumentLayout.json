@@ -1,7 +1,20 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\dddzu\\source\\repos\\TP_MODUL10_103022400066\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{931F20B6-E920-9506-741A-62FC6F3E43D9}|TP_MODUL10_103022400066.csproj|c:\\users\\dddzu\\source\\repos\\tp_modul10_103022400066\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{931F20B6-E920-9506-741A-62FC6F3E43D9}|TP_MODUL10_103022400066.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{931F20B6-E920-9506-741A-62FC6F3E43D9}|TP_MODUL10_103022400066.csproj|c:\\users\\dddzu\\source\\repos\\tp_modul10_103022400066\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{931F20B6-E920-9506-741A-62FC6F3E43D9}|TP_MODUL10_103022400066.csproj|solutionrelative:film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{931F20B6-E920-9506-741A-62FC6F3E43D9}|TP_MODUL10_103022400066.csproj|c:\\users\\dddzu\\source\\repos\\tp_modul10_103022400066\\filmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{931F20B6-E920-9506-741A-62FC6F3E43D9}|TP_MODUL10_103022400066.csproj|solutionrelative:filmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +22,51 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Film.cs",
+              "DocumentMoniker": "C:\\Users\\dddzu\\source\\repos\\TP_MODUL10_103022400066\\Film.cs",
+              "RelativeDocumentMoniker": "Film.cs",
+              "ToolTip": "C:\\Users\\dddzu\\source\\repos\\TP_MODUL10_103022400066\\Film.cs",
+              "RelativeToolTip": "Film.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:04:51.664Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dddzu\\source\\repos\\TP_MODUL10_103022400066\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\dddzu\\source\\repos\\TP_MODUL10_103022400066\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:09:47.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FilmController.cs",
+              "DocumentMoniker": "C:\\Users\\dddzu\\source\\repos\\TP_MODUL10_103022400066\\FilmController.cs",
+              "RelativeDocumentMoniker": "FilmController.cs",
+              "ToolTip": "C:\\Users\\dddzu\\source\\repos\\TP_MODUL10_103022400066\\FilmController.cs",
+              "RelativeToolTip": "FilmController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:05:23.721Z",
+              "EditorCaption": ""
             }
           ]
         }
